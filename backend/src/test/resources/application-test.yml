@@ -1,0 +1,17 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:producttestdb;MODE=PostgreSQL;DB_CLOSE_DELAY=-1
+    username: sa
+    password:
+    driver-class-name: org.h2.Driver
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: false
+  cache:
+    type: caffeine
+
+app:
+  jwt:
+    secret: dGhpc2lzYXRlc3RzZWNyZXRrZXlmb3Jwcm9kdWN0YXBpMjU2Yml0c21pbmltdW0xMjM0NTY=
+    expiration-ms: 3600000
